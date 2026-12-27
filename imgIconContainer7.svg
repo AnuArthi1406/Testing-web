@@ -1,0 +1,9 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="42.5649" height="42.9199" viewBox="0 0 42.5649 42.9199" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="Icon Container">
+<mask id="stroke0_0_44" fill="white">
+<path d="M42.5649 21.4599C42.5649 33.3119 33.0364 42.9199 21.2825 42.9199C9.52849 42.9199 0 33.3119 0 21.4599C0 9.60794 9.52849 0 21.2825 0C33.0364 0 42.5649 9.60794 42.5649 21.4599Z"/>
+</mask>
+<ellipse id="Ellipse 132" cx="21.2825" cy="21.4599" rx="21.2825" ry="21.4599" stroke-width="2" stroke="#7300FF" mask="url(#stroke0_0_44)"/>
+<path id="Vector" d="M12.8497 17.8158L20.2631 25.1416C20.4269 25.3035 20.6491 25.3944 20.8809 25.3944C21.1126 25.3944 21.3348 25.3035 21.4986 25.1416L28.912 17.8158" stroke-linecap="round" stroke-linejoin="round" stroke="#7300FF"/>
+</g>
+</svg>
